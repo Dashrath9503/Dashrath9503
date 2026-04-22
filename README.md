@@ -41,7 +41,6 @@ public class DashrathDeshmukh extends Developer {
 
     String motto = "Build. Break. Learn. Repeat. 🔁";
 }
-` `` ` (remove spaces)
 
 ---
 
