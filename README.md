@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dashrath%20Deshmukh&fontSize=55&fontColor=00d4ff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Spring%20Boot%20%7C%20MySQL&descAlignY=60&descSize=18&descColor=a0c4ff"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer+%F0%9F%9A%80;Spring+Boot+%2B+MySQL+%2B+REST+APIs;Building+Real-World+Projects+%F0%9F%92%BC;MCA+Final+Year+%40+SRTMU+Nanded+%F0%9F%8E%93;Open+to+Work+%26+Collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer+%F0%9F%9A%80;Spring+Boot+%2B+MySQL+%2B+REST+APIs;Building+Real-World+Projects+%F0%9F%92%BC;Open+to+Work+%26+Collaborations+%F0%9F%A4%9D" alt="Typing SVG" />
 </a>
 
 <br/>
